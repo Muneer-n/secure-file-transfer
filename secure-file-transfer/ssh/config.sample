@@ -1,0 +1,13 @@
+# ~/.ssh/config
+Host myserver
+    HostName 1.2.3.4
+    User ubuntu
+    Port 22
+    IdentityFile ~/.ssh/id_rsa
+    StrictHostKeyChecking accept-new
+    ServerAliveInterval 60
+    ServerAliveCountMax 120
+
+# Then you can use:
+#   scp -r ./data myserver:/remote/data
+#   rsync -avz ./data myserver:/remote/data

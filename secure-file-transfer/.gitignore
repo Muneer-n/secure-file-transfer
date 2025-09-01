@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives & logs
+*.zip
+*.tar.gz
+*.log
+
+# Secrets / SSH keys (never commit real ones)
+*.pem
+id_*
+known_hosts
+.env
